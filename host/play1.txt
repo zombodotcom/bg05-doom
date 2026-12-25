@@ -1,0 +1,27 @@
+100 shot loading
+3000 shot start
+3100 touch 120 100
+3200 touch 120 60
+5200 shot walk
+5300 up
+5600 key 2
+5800 shot fire
+6600 key 0
+7000 touch 60 220
+7100 up
+8000 shot weapon
+8100 touch 120 100
+8200 touch 160 100
+9000 shot turn
+9100 up
+9500 key 1
+9650 key 0
+10500 shot menu
+10600 touch 120 120
+10650 up
+11600 shot menu2
+11700 key 1
+11800 key 0
+12600 key 1
+12700 key 0
+13500 shot back

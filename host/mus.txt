@@ -1,0 +1,22 @@
+2500 key 1
+2600 key 0
+3000 touch 120 120
+3050 touch 120 144
+3100 up
+3400 touch 120 120
+3450 up
+3700 touch 120 100
+3800 touch 120 124
+3950 touch 120 144
+4100 touch 120 164
+4300 up
+4500 shot low
+4800 touch 120 120
+4850 up
+5300 shot high
+7000 touch 120 120
+7050 up
+7500 shot off
+10000 touch 120 120
+10050 up
+10500 shot lowagain

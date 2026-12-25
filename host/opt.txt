@@ -1,0 +1,15 @@
+3000 key 1
+3100 key 0
+3600 touch 120 120
+3650 touch 120 144
+3900 up
+4300 shot main
+4600 touch 120 120
+4650 up
+5300 shot options
+5600 touch 120 120
+5650 up
+6300 shot endgame
+6600 touch 120 120
+6650 up
+8500 shot restarted

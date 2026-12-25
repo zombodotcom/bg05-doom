@@ -1,0 +1,15 @@
+work/
+out/
+__pycache__/
+*.pyc
+# game data, built firmware and flash dumps do not belong in here
+*.wad
+*.WAD
+*.dat
+*.DAT
+*.ufw
+*.bin
+*.elf
+*.zip
+doom_sounds.c
+doom_tune.c

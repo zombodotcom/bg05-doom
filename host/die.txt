@@ -1,0 +1,18 @@
+3000 hurt 40
+3500 shot hurt
+4000 hurt 200
+6000 shot dead
+6500 touch 120 100
+6600 up
+8000 shot again
+9000 key 1
+9100 key 0
+9500 touch 120 120
+9700 touch 120 164
+9900 up
+10300 shot last
+10500 touch 120 100
+10600 up
+11200 shot prompt
+11500 touch 120 100
+11600 up

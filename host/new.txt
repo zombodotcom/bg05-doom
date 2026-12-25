@@ -1,0 +1,8 @@
+3000 key 1
+3100 key 0
+3600 touch 120 120
+3650 up
+4300 shot skill
+4600 touch 120 120
+4650 up
+6500 shot newgame

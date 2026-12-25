@@ -1,0 +1,11 @@
+3000 exit
+3300 shot wi0
+5000 key 2
+5100 key 0
+6500 shot wi1
+7000 key 2
+7100 key 0
+9000 shot next0
+9500 key 2
+9600 key 0
+12000 shot next1
